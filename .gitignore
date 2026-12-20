@@ -1,0 +1,10 @@
+# Private source scans — never publish the original photographs
+reference/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# OS / editor
+Thumbs.db
+.DS_Store
