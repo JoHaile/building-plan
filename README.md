@@ -23,6 +23,20 @@ every drawing is inlined, and the **Download SVG** button saves the active sheet
 Each SVG is a single standalone file with its own `<defs>`, so it opens in any
 browser, Illustrator, Inkscape or Figma.
 
+## Drawings
+
+### A-101 · Ground floor
+<img src="svg/ground-floor.svg" alt="Ground floor plan — A-101" width="820">
+
+### A-102 · First floor
+<img src="svg/first-floor.svg" alt="First floor plan — A-102" width="820">
+
+### A-103 · Second floor
+<img src="svg/second-floor.svg" alt="Second floor plan — A-103" width="820">
+
+### A-104 · Front elevation
+<img src="svg/front-elevation.svg" alt="Front elevation — A-104" width="820">
+
 ## Viewer
 
 - **Tabs** switch sheets; **Download SVG** exports the one you are looking at.
